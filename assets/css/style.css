@@ -2890,3 +2890,36 @@ body {
 .style-duo-him-card .style-duo-frame img{object-fit:cover;object-position:center top}
 .collection-photo-romex img{object-fit:contain;padding:12px;box-sizing:border-box}
 @media(max-width:760px){.style-duo-him-card{grid-template-columns:1fr}.style-duo-him-card .style-duo-image{min-height:390px}}
+
+
+/* Trends for Him: portrait on the left, editorial copy on the right. */
+.style-duo-him-card {
+  grid-template-columns: minmax(320px, 1.14fr) minmax(280px, .86fr);
+}
+.style-duo-him-card .style-duo-image {
+  grid-column: 1;
+  grid-row: 1;
+}
+.style-duo-him-card .style-duo-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+@media (max-width: 850px) {
+  .style-duo-him-card {
+    grid-template-columns: 1fr;
+  }
+  .style-duo-him-card .style-duo-image {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 22px 22px 0;
+  }
+  .style-duo-him-card .style-duo-copy {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}
+@media (max-width: 560px) {
+  .style-duo-him-card .style-duo-image {
+    padding: 14px 14px 0;
+  }
+}
