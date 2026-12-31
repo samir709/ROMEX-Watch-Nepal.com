@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ROMEX Watch Nepal — Collection</title>
-  <meta name="description" content="Explore all ROMEX Watch Nepal women's timepieces by finish.">
+  <meta name="description" content="Explore all ROMEX Watch Nepal timepieces by gender and finish.">
   <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body>
@@ -52,12 +52,19 @@
           <h1>All timepieces.</h1>
         </div>
 
-        <div class="collection-page-filters" aria-label="Collection filters">
-          <button class="collection-filter active" data-filter="all" type="button">All</button>
+        <div class="collection-filter-groups">
+         <div class="collection-page-filters gender-page-filters" aria-label="Filter by gender">
+          <button class="collection-filter active" data-gender="all" type="button">All</button>
+          <button class="collection-filter" data-gender="women" type="button">Girls</button>
+          <button class="collection-filter" data-gender="men" type="button">Men</button>
+         </div>
+         <div class="collection-page-filters" aria-label="Filter by finish">
+          <button class="collection-filter active" data-filter="all" type="button">All finishes</button>
           <button class="collection-filter" data-filter="gold" type="button">Royal Gold</button>
           <button class="collection-filter" data-filter="rose" type="button">Rose Classic</button>
           <button class="collection-filter" data-filter="silver" type="button">Silver Classic</button>
           <button class="collection-filter" data-filter="green" type="button">Emerald Green</button>
+         </div>
         </div>
       </div>
 
