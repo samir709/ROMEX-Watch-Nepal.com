@@ -59,8 +59,13 @@ function taxonomyFields(product = {}) {
           <option value="green" ${product.collection === 'green' ? 'selected' : ''}>Emerald Green</option>
         </select>
       </label>
-
-
+      <label>
+        Gender
+        <select name="gender" required>
+          <option value="women" >Girls / Women</option>
+          <option value="men">Boys / Men</option>
+        </select>
+      </label>
     </div>
   `;
 }
@@ -276,7 +281,7 @@ async function saveProduct(event) {
 
   if (taxonomyReady) {
     payload.collection = form.get('collection');
-    payload.gender = 'women';
+    payload.gender = form.get('gender') || 'women';
   }
 
   const { error } = await db()

@@ -47,7 +47,7 @@
     return {
       ...localProduct,
       ...product,
-      gender: 'women',
+      gender: product.gender || localProduct?.gender || 'women',
       images: cloudImages.length ? cloudImages : localImages,
       specs: product.specs || localProduct?.specs || {}
     };
@@ -88,7 +88,7 @@
           if (mergedProducts.length) {
             products = mergedProducts.map((product) => ({
               ...product,
-              gender: 'women',
+              gender: product.gender || 'women',
               images: Array.isArray(product.images) ? product.images : []
             }));
             updateCartCount();
@@ -113,7 +113,7 @@
     if (!readyPromise) {
       products = baseProducts.map((product) => ({
         ...product,
-        gender: 'women',
+        gender: product.gender || 'women',
         images: Array.isArray(product.images) ? product.images : []
       }));
       updateCartCount();
