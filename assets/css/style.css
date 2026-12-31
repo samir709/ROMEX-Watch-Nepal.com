@@ -2892,6 +2892,9 @@ body {
 @media(max-width:760px){.style-duo-him-card{grid-template-columns:1fr}.style-duo-him-card .style-duo-image{min-height:390px}}
 
 
+/* Trends for Him: match the outer section background to the navy copy panel. */
+.style-duo-him { background: #0d1118; }
+
 /* Trends for Him: portrait on the left, editorial copy on the right. */
 .style-duo-him-card {
   grid-template-columns: minmax(320px, 1.14fr) minmax(280px, .86fr);
