@@ -2944,3 +2944,15 @@ body {
 .style-duo-single.style-duo-him .style-duo-frame img {
   background: #0d1118;
 }
+
+
+/* Definitive Trends for Him navy background override. */
+#trends-for-him,
+#trends-for-him > .style-duo-him-card,
+#trends-for-him .style-duo-copy,
+#trends-for-him .style-duo-image,
+#trends-for-him .style-duo-frame,
+#trends-for-him .style-duo-frame img {
+  background: #0d1118 !important;
+  background-image: none !important;
+}
