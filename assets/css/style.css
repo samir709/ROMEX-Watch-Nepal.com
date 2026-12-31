@@ -2932,3 +2932,6 @@ body {
     padding: 14px 14px 0;
   }
 }
+
+/* Final override: the whole Trends for Him section must stay navy. */
+.style-duo-single.style-duo-him { background: #0d1118; }
