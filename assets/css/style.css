@@ -2892,8 +2892,14 @@ body {
 @media(max-width:760px){.style-duo-him-card{grid-template-columns:1fr}.style-duo-him-card .style-duo-image{min-height:390px}}
 
 
-/* Trends for Him: match the outer section background to the navy copy panel. */
-.style-duo-him { background: #0d1118; }
+/* Trends for Him: use the same navy across the entire section, including behind the portrait. */
+.style-duo-him,
+.style-duo-him .style-duo-him-card,
+.style-duo-him .style-duo-image,
+.style-duo-him .style-duo-frame,
+.style-duo-him .style-duo-frame img {
+  background-color: #0d1118;
+}
 
 /* Trends for Him: portrait on the left, editorial copy on the right. */
 .style-duo-him-card {
