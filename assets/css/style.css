@@ -2935,3 +2935,12 @@ body {
 
 /* Final override: the whole Trends for Him section must stay navy. */
 .style-duo-single.style-duo-him { background: #0d1118; }
+
+
+/* Remove the remaining black gradient and image-frame fill in Trends for Him. */
+.style-duo-single.style-duo-him .style-duo-him-card,
+.style-duo-single.style-duo-him .style-duo-image,
+.style-duo-single.style-duo-him .style-duo-frame,
+.style-duo-single.style-duo-him .style-duo-frame img {
+  background: #0d1118;
+}
