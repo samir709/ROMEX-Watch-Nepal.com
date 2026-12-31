@@ -153,12 +153,12 @@
     <div class="container">
      <div class="section-head">
       <div>
-       <div class="eyebrow">
-        OUR COLLECTION
-       </div>
-       <h2>
-        Selected timepieces
-       </h2>
+       <div class="eyebrow">OUR COLLECTION</div>
+       <h2>Selected timepieces</h2>
+      </div>
+      <div class="gender-switch" role="group" aria-label="Choose watch collection">
+       <button type="button" class="gender-switch-button active" data-home-gender="women" aria-pressed="true">Girls</button>
+       <button type="button" class="gender-switch-button" data-home-gender="men" aria-pressed="false">Men</button>
       </div>
       <div class="collection-actions">
        <a class="text-button" href="collection.html">
@@ -180,6 +180,19 @@
       <a class="text-button" href="collection.html">
        View all timepieces &rarr;
       </a>
+     </div>
+    </div>
+   </section>
+   <section class="section collection-products men-picks-section" id="men-picks">
+    <div class="container">
+     <div class="section-head">
+      <div><div class="eyebrow">THE MEN'S COLLECTION</div><h2>Men's picks</h2></div>
+      <div class="collection-actions"><a class="text-button" href="collection.html?gender=men">View all men</a></div>
+     </div>
+     <div class="product-rail-wrap">
+      <button aria-label="Previous men's watches" class="rail-arrow rail-arrow-prev" id="men-prev" type="button">&larr;</button>
+      <div class="product-rail" id="men-product-grid"></div>
+      <button aria-label="Next men's watches" class="rail-arrow rail-arrow-next" id="men-next" type="button">&rarr;</button>
      </div>
     </div>
    </section>

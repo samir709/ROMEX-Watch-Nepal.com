@@ -2866,3 +2866,15 @@ body {
   .green-dial-section .product-rail .product-rail-card { flex-basis: 78%; }
   .green-dial-section .section-head h2 { font-size: 28px; }
 }
+
+/* Gender selector and dual collection rails */
+.gender-switch{display:flex;gap:8px;align-items:center}
+.gender-switch-button{border:1px solid #cfcfcf;background:#fff;color:#222;padding:11px 22px;min-width:88px;font:inherit;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:.2s}
+.gender-switch-button.active,.gender-switch-button:hover{background:#111;color:#fff;border-color:#111}
+.men-picks-section{background:#f6f5f2}
+.collection-filter-groups{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.gender-page-filters{padding-bottom:4px;border-bottom:1px solid var(--line)}
+.collection-page-filters{display:flex;flex-wrap:wrap;gap:8px}
+.collection-filter{border:1px solid #d6d6d2;background:#fff;color:#222;padding:10px 15px;cursor:pointer;font:inherit;font-size:11px;letter-spacing:.06em}
+.collection-filter.active{background:#111;color:#fff;border-color:#111}
+@media(max-width:760px){.section-head{align-items:flex-start}.gender-switch{margin-top:12px}.collection-filter-groups{align-items:flex-start;width:100%}.collection-page-filters{justify-content:flex-start}}
