@@ -2878,3 +2878,15 @@ body {
 .collection-filter{border:1px solid #d6d6d2;background:#fff;color:#222;padding:10px 15px;cursor:pointer;font:inherit;font-size:11px;letter-spacing:.06em}
 .collection-filter.active{background:#111;color:#fff;border-color:#111}
 @media(max-width:760px){.section-head{align-items:flex-start}.gender-switch{margin-top:12px}.collection-filter-groups{align-items:flex-start;width:100%}.collection-page-filters{justify-content:flex-start}}
+
+/* ROMEX collection filters and Trends for Him */
+.collection-page-filters [data-gender]{min-width:92px}
+.style-duo-him-card{background:#0d1118;color:#fff}
+.style-duo-him-card .style-duo-copy{background:#0d1118;color:#fff}
+.style-duo-him-card .style-duo-kicker,.style-duo-him-card p{color:#c7cbd1}
+.style-duo-him-card .style-duo-label{color:#fff}
+.style-duo-him-card .style-duo-link{color:#fff;border-color:rgba(255,255,255,.65)}
+.style-duo-him-card .style-duo-frame{background:#111820}
+.style-duo-him-card .style-duo-frame img{object-fit:cover;object-position:center top}
+.collection-photo-romex img{object-fit:contain;padding:12px;box-sizing:border-box}
+@media(max-width:760px){.style-duo-him-card{grid-template-columns:1fr}.style-duo-him-card .style-duo-image{min-height:390px}}
